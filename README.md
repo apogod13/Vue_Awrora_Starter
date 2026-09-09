@@ -1,9 +1,6 @@
 # Awrora Starter - Vue JS Landing Page Template
 ----------
 
-### Read documentation here
-http://ilhammeidi.github.io/awrora-docs
-
 ### Template Feature
 - Modern Technologies. Built with one of most popular javascript library Vue.JS, Vuetify and Nuxt.JS with SSR
 - Premium designs. Simple and elegant multi color scheme
@@ -18,13 +15,6 @@ http://ilhammeidi.github.io/awrora-docs
 - Clean code maintained by eslint.
 - Fully vector icons and font icons.
 - And many more…
-
-# Get All Landing Page Collection
-![Awrora](https://ilhammeidi.github.io/awrora-docs/images/banner.jpg)
-
-[GET IT NOW on Envato](https://themeforest.net/item/awrora-vue-js-landing-page-collection/31173494)
-
-[SEE DEMO](https://awrora.netlify.app/)
 
 ### Installation
 
@@ -42,6 +32,3 @@ http://ilhammeidi.github.io/awrora-docs
  - Then start the app
     `npm start`
  - Navigate to  [http://localhost:8000](http://localhost:8000)
-
-### License
-This project is licensed under the terms of the [MIT license](https://github.com/ilhammeidi/boss-lite/blob/master/LICENSE.txt).
