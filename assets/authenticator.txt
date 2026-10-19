@@ -1,0 +1,10 @@
+otpauth://totp/Justing%20Goodman%20Gmail:?secret=zaso6ljc764uyjle2nchffxqp436fpkp&issuer=Justing%20Goodman%20Gmail
+otpauth://totp/apobyte.me%40gmail.com:?secret=diqs57sij274qdsahfpdf527mnlveujl&issuer=apobyte.me%40gmail.com
+otpauth://totp/Ben%20CA%20Slack:?secret=LOJE3BQKA5F66YOJDEZUGD2DNMNOUDBE&issuer=Ben%20CA%20Slack
+otpauth://totp/ChatGPT:?secret=qul2e4h4emvqu7w5wrrhjxm6enreda5t&issuer=ChatGPT
+otpauth://totp/Ben%20CA%20Workmail:?secret=re46aauuekgoawuslixeznca7y4px7pp&issuer=Ben%20CA%20Workmail
+otpauth://totp/Google:daniel.sauve%40tigertracks.ai?secret=fpdblrem64fxyjhgj3k4rr4y3ffrdxz5&issuer=Google
+otpauth://totp/Octo:?secret=UGFQH23K2RFLYFY7KKDEJKJDQ2ACPER5&issuer=Octo
+otpauth://totp/GitHub:leonis0585?secret=UQ7ALGPUL4CROGXE&issuer=GitHub
+otpauth://totp/Google:apo.god.0585%40gmail.com?secret=3zozf55ewqloe6lvyz3ozdv6q2zr2a7n&issuer=Google
+otpauth://totp/Vercel:apo.god.0585%40gmail.com?secret=ABM2ZD3JOJ4BIV4KXZCSBXZ3FHUZ3242&issuer=Vercel
